@@ -16,3 +16,4 @@
 {"benchmark_id": "mesh_bench_08d893d2", "date": "2026-11-28", "timestamp": "2026-11-28T13:00:07.631819+00:00", "hop_1_latency_ms": 0.235, "hop_2_latency_ms": 0.157, "hop_3_latency_ms": 0.149, "qps_throughput": 12745.8}
 {"benchmark_id": "mesh_bench_1bc20698", "date": "2026-11-29", "timestamp": "2026-11-29T13:14:06.265783+00:00", "hop_1_latency_ms": 0.219, "hop_2_latency_ms": 0.158, "hop_3_latency_ms": 0.103, "qps_throughput": 12728.9}
 {"benchmark_id": "mesh_bench_b5f1167e", "date": "2026-11-30", "timestamp": "2026-11-30T13:06:32.674340+00:00", "hop_1_latency_ms": 0.242, "hop_2_latency_ms": 0.119, "hop_3_latency_ms": 0.122, "qps_throughput": 11799.2}
+{"benchmark_id": "mesh_bench_84acd64d", "date": "2026-12-01", "timestamp": "2026-12-01T13:31:58.848949+00:00", "hop_1_latency_ms": 0.246, "hop_2_latency_ms": 0.144, "hop_3_latency_ms": 0.126, "qps_throughput": 13155.0}
