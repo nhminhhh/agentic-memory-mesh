@@ -24,3 +24,4 @@
 | 2026-12-02 | Multi-Hop Traversal | 0.12 ms | 12,023 QPS | **Passed (<0.25ms)** |
 | 2026-12-03 | Multi-Hop Traversal | 0.14 ms | 12,371 QPS | **Passed (<0.25ms)** |
 | 2026-12-04 | Multi-Hop Traversal | 0.14 ms | 11,877 QPS | **Passed (<0.25ms)** |
+| 2026-12-05 | Multi-Hop Traversal | 0.17 ms | 12,305 QPS | **Passed (<0.25ms)** |
