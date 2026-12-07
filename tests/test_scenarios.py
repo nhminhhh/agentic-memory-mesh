@@ -310,3 +310,16 @@ def test_associative_recall_scenario_2026_12_06_773a01():
     )
     res = engine.recall("Entity_2026_12_06_773a01", top_k=1)
     assert len(res.episodes) == 1
+
+
+def test_associative_recall_scenario_2026_12_07_3545ae():
+    from memory_mesh.engine import MemoryMeshEngine
+    engine = MemoryMeshEngine()
+    engine.ingest(
+        content="Testing auto-linking between Entity_2026_12_07_3545ae and Tool_3545ae",
+        importance=0.8,
+        entities=["Entity_2026_12_07_3545ae", "Tool_3545ae"],
+        relations=[("Entity_2026_12_07_3545ae", "Tool_3545ae", "UTILIZES")],
+    )
+    res = engine.recall("Entity_2026_12_07_3545ae", top_k=1)
+    assert len(res.episodes) == 1
