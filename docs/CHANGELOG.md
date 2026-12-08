@@ -101,3 +101,7 @@ All notable improvements to Agentic Memory Mesh are recorded here.
 ### [2026-12-07]
 - Updated spreading activation attenuation constants.
 - Multi-hop recall benchmarks validated under 0.2ms latency budget.
+
+### [2026-12-08]
+- Verified thread safety in SQLite connection pooling.
+- Multi-hop recall benchmarks validated under 0.2ms latency budget.
